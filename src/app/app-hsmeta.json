@@ -1,0 +1,33 @@
+{
+  "uid": "veraops_hubspot_app",
+  "type": "app",
+  "config": {
+    "name": "VeraOps",
+    "description": "Relationship Digest inside HubSpot: relationship context, signals, suggested outreach and after-actions on every contact.",
+    "logo": "/app/veraops-logo.png",
+    "distribution": "private",
+    "auth": {
+      "type": "static",
+      "requiredScopes": [
+        "oauth",
+        "crm.objects.contacts.read",
+        "crm.objects.contacts.write",
+        "crm.objects.companies.read",
+        "crm.objects.deals.read"
+      ],
+      "optionalScopes": [],
+      "conditionallyRequiredScopes": []
+    },
+    "permittedUrls": {
+      "fetch": ["https://api.hubapi.com", "https://api.example.com"],
+      "iframe": [],
+      "img": []
+    },
+    "support": {
+      "supportEmail": "support@example.com",
+      "documentationUrl": "https://example.com/docs",
+      "supportUrl": "https://example.com/support",
+      "supportPhone": "+10000000000"
+    }
+  }
+}

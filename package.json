@@ -1,0 +1,24 @@
+{
+  "name": "hubspot-app-development",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "VeraOps HubSpot app: Relationship Digest inside the CRM.",
+  "scripts": {
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "properties:create": "node scripts/create-properties.mjs",
+    "seed": "node scripts/seed-test-data.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "workspaces": [
+    "src/app/shared",
+    "src/app/cards",
+    "src/app/pages",
+    "src/app/settings"
+  ]
+}
