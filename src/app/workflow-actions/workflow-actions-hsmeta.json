@@ -1,0 +1,37 @@
+{
+  "uid": "veraops_mark_important_action",
+  "type": "workflow-action",
+  "config": {
+    "actionUrl": "https://api.example.com/hubspot/workflow-actions/after-action",
+    "isPublished": false,
+    "supportedClients": [{ "client": "WORKFLOWS" }],
+    "inputFields": [
+      {
+        "typeDefinition": {
+          "name": "action",
+          "type": "enumeration",
+          "fieldType": "select",
+          "options": [
+            { "value": "important", "label": "Mark as important" },
+            { "value": "normal", "label": "Set to normal" },
+            { "value": "do_not_contact", "label": "Do not contact" }
+          ]
+        },
+        "supportedValueTypes": ["STATIC_VALUE"],
+        "isRequired": true
+      }
+    ],
+    "labels": {
+      "en": {
+        "actionName": "VeraOps after-action",
+        "actionDescription": "Tell VeraOps how to treat this contact in future digests.",
+        "actionCardContent": "VeraOps: {{action}}",
+        "inputFieldLabels": { "action": "After-action" },
+        "inputFieldDescriptions": {
+          "action": "The same choice the digest's after-action buttons offer."
+        }
+      }
+    },
+    "objectTypes": ["CONTACT"]
+  }
+}
