@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  ui-extensions:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: src/app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: src/app/package-lock.json
+      - name: Install
+        run: npm ci
+      - name: Typecheck (cards, pages, settings, shared)
+        run: npm run typecheck
+      - name: Lint
+        run: npm run lint
+      - name: Test shared logic
+        run: npm test
+      - name: Scripts dry run
+        working-directory: .
+        run: |
+          node scripts/create-properties.mjs --dry-run
+          node scripts/seed-test-data.mjs --dry-run
