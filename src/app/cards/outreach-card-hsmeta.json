@@ -1,0 +1,10 @@
+{
+  "uid": "veraops_outreach_card",
+  "type": "card",
+  "config": {
+    "name": "VeraOps · Outreach",
+    "location": "crm.record.tab",
+    "entrypoint": "/app/cards/OutreachCard.tsx",
+    "objectTypes": ["contacts"]
+  }
+}

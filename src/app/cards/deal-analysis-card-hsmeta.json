@@ -1,0 +1,10 @@
+{
+  "uid": "veraops_deal_analysis_card",
+  "type": "card",
+  "config": {
+    "name": "VeraOps · Deal Analysis",
+    "location": "crm.record.sidebar",
+    "entrypoint": "/app/cards/DealAnalysisCard.tsx",
+    "objectTypes": ["contacts"]
+  }
+}

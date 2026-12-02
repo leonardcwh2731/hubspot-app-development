@@ -1,0 +1,10 @@
+{
+  "uid": "veraops_relationship_card",
+  "type": "card",
+  "config": {
+    "name": "VeraOps · Relationship",
+    "location": "crm.record.sidebar",
+    "entrypoint": "/app/cards/RelationshipCard.tsx",
+    "objectTypes": ["contacts"]
+  }
+}

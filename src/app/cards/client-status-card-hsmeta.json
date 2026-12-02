@@ -1,0 +1,10 @@
+{
+  "uid": "veraops_client_status_card",
+  "type": "card",
+  "config": {
+    "name": "VeraOps · Client Status",
+    "location": "crm.record.tab",
+    "entrypoint": "/app/cards/ClientStatusCard.tsx",
+    "objectTypes": ["contacts"]
+  }
+}

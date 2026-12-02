@@ -1,0 +1,10 @@
+{
+  "uid": "veraops_warm_intro_card",
+  "type": "card",
+  "config": {
+    "name": "VeraOps · Warm Intro Path",
+    "location": "crm.record.sidebar",
+    "entrypoint": "/app/cards/WarmIntroCard.tsx",
+    "objectTypes": ["contacts"]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "uid": "veraops_signals_card",
+  "type": "card",
+  "config": {
+    "name": "VeraOps · Signals",
+    "location": "crm.record.tab",
+    "entrypoint": "/app/cards/SignalsCard.tsx",
+    "objectTypes": ["contacts"]
+  }
+}
